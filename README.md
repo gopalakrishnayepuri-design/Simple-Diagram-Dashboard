@@ -1,70 +1,156 @@
-# Getting Started with Create React App
+# Diagram Dashboard (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple **React dashboard application** that allows users to upload a diagram image, view it with zoom controls, and interact with a list of circuit components. Selecting a component highlights its location on the diagram.
+
+This project was built as a **frontend assessment** to demonstrate React fundamentals, UI layout, and component-based architecture.
+
+---
+
+## Features
+
+* Upload diagram images (PNG / JPG)
+* Image preview after upload
+* Zoom controls (Zoom In, Zoom Out, Reset)
+* Sidebar showing detected components
+* Highlight selected component
+* Highlight overlay on the diagram
+* Clean React component structure
+
+---
+
+## Demo UI Layout
+
+Upload Section
+
+| Diagram Viewer | Components |
+| -------------- | ---------- |
+| Image Display  | Resistor   |
+| Zoom Controls  | Capacitor  |
+| Highlight Area | Diode      |
+
+```
+           | Transistor  
+```
+
+---
+
+## Tech Stack
+
+* React (Functional Components)
+* React Hooks (useState, useEffect)
+* react-zoom-pan-pinch (Zoom functionality)
+* JavaScript
+* CSS
+
+---
+
+## Project Structure
+
+```
+src
+│
+├── components
+│   ├── UploadBox.jsx
+│   ├── DiagramViewer.jsx
+│   ├── ComponentList.jsx
+│
+├── pages
+│   └── Dashboard.jsx
+│
+├── services
+│   └── api.js
+│
+├── App.js
+└── index.js
+```
+
+---
+
+## How It Works
+
+1. The user uploads a diagram image.
+2. The diagram is displayed in the **Diagram Viewer**.
+3. Zoom controls allow the user to zoom in, zoom out, or reset the view.
+4. The **Components panel** displays a list of components from mock API data.
+5. When a component is selected:
+
+   * The sidebar item is highlighted.
+   * A highlight box appears on the diagram showing the component location.
+
+---
+
+## Installation & Setup
+
+### 1. Clone the repository
+
+```
+git clone https://github.com/yourusername/diagram-dashboard.git
+```
+
+### 2. Navigate to the project folder
+
+```
+cd diagram-dashboard
+```
+
+### 3. Install dependencies
+
+```
+npm install
+```
+
+### 4. Install required libraries
+
+```
+npm install axios react-dropzone react-zoom-pan-pinch
+```
+
+### 5. Start the development server
+
+```
+npm start
+```
+
+The application will run at:
+
+```
+http://localhost:3000
+```
+
+---
 
 ## Available Scripts
 
-In the project directory, you can run:
+```
+npm start
+```
 
-### `npm start`
+Runs the app in development mode.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```
+npm run build
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Builds the app for production.
 
-### `npm test`
+```
+npm test
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Launches the test runner.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Future Improvements
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* AI-based component detection
+* Clickable diagram elements
+* Drag-and-drop image upload
+* Better responsive design
+* Interactive SVG overlays
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## Author
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Developed as part of a **React Frontend Assessment Project**.
