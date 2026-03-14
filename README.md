@@ -84,7 +84,7 @@ src
 ### 1. Clone the repository
 
 ```
-git clone https://github.com/yourusername/diagram-dashboard.git
+git clone https://github.com/gopalakrishnayepuri-design/Simple-Diagram-Dashboard.git
 ```
 
 ### 2. Navigate to the project folder
